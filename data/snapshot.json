@@ -1,17 +1,17 @@
 {
-  "fetchedAt": 1796115112,
-  "fetchedAtIso": "2026-12-01T14:21:52.723461+05:30",
+  "fetchedAt": 1796134525,
+  "fetchedAtIso": "2026-12-01T19:45:25.367135+05:30",
   "quotes": {
     "NIFTY": {
-      "price": 25890.75,
+      "price": 25893.25,
       "prev": 26150.5508,
-      "change": -259.8008,
-      "pct": -0.993,
+      "change": -257.3008,
+      "pct": -0.984,
       "todaySession": {
         "open": 26032.9492,
         "high": 26077.1504,
         "low": 25864.3496,
-        "close": 25890.75,
+        "close": 25893.25,
         "date": "2026-12-01"
       },
       "priorSession": {
@@ -21,19 +21,19 @@
         "close": 26150.5508,
         "date": "2026-11-30"
       },
-      "ts": 1796115031,
+      "ts": 1796134443,
       "source": "yfinance"
     },
     "BANKNIFTY": {
-      "price": 64220.6016,
+      "price": 64168.0508,
       "prev": 64787.1484,
-      "change": -566.5469,
-      "pct": -0.874,
+      "change": -619.0977,
+      "pct": -0.956,
       "todaySession": {
         "open": 64361.25,
         "high": 64663.0,
         "low": 64015.1484,
-        "close": 64220.6016,
+        "close": 64168.0508,
         "date": "2026-12-01"
       },
       "priorSession": {
@@ -43,19 +43,19 @@
         "close": 64787.1484,
         "date": "2026-11-30"
       },
-      "ts": 1796115031,
+      "ts": 1796134444,
       "source": "yfinance"
     },
     "INDIAVIX": {
-      "price": 15.865,
+      "price": 15.7725,
       "prev": 16.16,
-      "change": -0.295,
-      "pct": -1.825,
+      "change": -0.3875,
+      "pct": -2.398,
       "todaySession": {
         "open": 16.155,
         "high": 16.205,
         "low": 15.0375,
-        "close": 15.865,
+        "close": 15.7725,
         "date": "2026-12-01"
       },
       "priorSession": {
@@ -65,7 +65,7 @@
         "close": 16.16,
         "date": "2026-11-30"
       },
-      "ts": 1796115032,
+      "ts": 1796134445,
       "source": "yfinance"
     },
     "SP500": {
@@ -87,7 +87,7 @@
         "close": 7297.4902,
         "date": "2026-11-27"
       },
-      "ts": 1796115032,
+      "ts": 1796134445,
       "source": "yfinance"
     },
     "NASDAQ": {
@@ -109,7 +109,7 @@
         "close": 24129.5,
         "date": "2026-11-27"
       },
-      "ts": 1796115033,
+      "ts": 1796134446,
       "source": "yfinance"
     },
     "DOW": {
@@ -131,19 +131,19 @@
         "close": 50774.9414,
         "date": "2026-11-27"
       },
-      "ts": 1796115034,
+      "ts": 1796134446,
       "source": "yfinance"
     },
     "DAX": {
-      "price": 25493.0996,
+      "price": 25527.0801,
       "prev": 25373.6797,
-      "change": 119.4199,
-      "pct": 0.471,
+      "change": 153.4004,
+      "pct": 0.605,
       "todaySession": {
         "open": 25558.5996,
-        "high": 25572.3008,
-        "low": 25487.9492,
-        "close": 25493.0996,
+        "high": 25594.9102,
+        "low": 25486.5293,
+        "close": 25527.0801,
         "date": "2026-12-01"
       },
       "priorSession": {
@@ -153,19 +153,19 @@
         "close": 25373.6797,
         "date": "2026-11-30"
       },
-      "ts": 1796115034,
+      "ts": 1796134447,
       "source": "yfinance"
     },
     "FTSE": {
-      "price": 10745.5898,
+      "price": 10771.0098,
       "prev": 10695.2002,
-      "change": 50.3896,
-      "pct": 0.471,
+      "change": 75.8096,
+      "pct": 0.709,
       "todaySession": {
         "open": 10694.3096,
         "high": 10771.8096,
         "low": 10694.3096,
-        "close": 10745.5898,
+        "close": 10771.0098,
         "date": "2026-12-01"
       },
       "priorSession": {
@@ -175,19 +175,19 @@
         "close": 10695.2002,
         "date": "2026-11-30"
       },
-      "ts": 1796115035,
+      "ts": 1796134447,
       "source": "yfinance"
     },
     "CAC": {
-      "price": 8165.8901,
+      "price": 8185.1201,
       "prev": 8150.1099,
-      "change": 15.7803,
-      "pct": 0.194,
+      "change": 35.0103,
+      "pct": 0.43,
       "todaySession": {
         "open": 8205.2803,
         "high": 8206.4697,
         "low": 8162.8799,
-        "close": 8165.8901,
+        "close": 8185.1201,
         "date": "2026-12-01"
       },
       "priorSession": {
@@ -197,7 +197,7 @@
         "close": 8150.1099,
         "date": "2026-11-30"
       },
-      "ts": 1796115035,
+      "ts": 1796134448,
       "source": "yfinance"
     },
     "NIKKEI": {
@@ -219,7 +219,7 @@
         "close": 60070.75,
         "date": "2026-11-30"
       },
-      "ts": 1796115036,
+      "ts": 1796134448,
       "source": "yfinance"
     },
     "HSI": {
@@ -241,7 +241,7 @@
         "close": 22902.4297,
         "date": "2026-11-30"
       },
-      "ts": 1796115036,
+      "ts": 1796134449,
       "source": "yfinance"
     },
     "KOSPI": {
@@ -263,19 +263,19 @@
         "close": 5221.1699,
         "date": "2026-11-30"
       },
-      "ts": 1796115037,
+      "ts": 1796134449,
       "source": "yfinance"
     },
     "DXY": {
-      "price": 104.21,
+      "price": 104.403,
       "prev": 104.39,
-      "change": -0.18,
-      "pct": -0.172,
+      "change": 0.013,
+      "pct": 0.012,
       "todaySession": {
         "open": 104.395,
         "high": 104.426,
-        "low": 104.181,
-        "close": 104.21,
+        "low": 103.938,
+        "close": 104.403,
         "date": "2026-12-01"
       },
       "priorSession": {
@@ -285,19 +285,19 @@
         "close": 104.39,
         "date": "2026-11-30"
       },
-      "ts": 1796115037,
+      "ts": 1796134450,
       "source": "yfinance"
     },
     "USDINR": {
-      "price": 92.3925,
+      "price": 92.39,
       "prev": 92.988,
-      "change": -0.5955,
-      "pct": -0.64,
+      "change": -0.598,
+      "pct": -0.643,
       "todaySession": {
         "open": 92.29,
-        "high": 92.4025,
+        "high": 92.54,
         "low": 91.54,
-        "close": 92.3925,
+        "close": 92.39,
         "date": "2026-12-01"
       },
       "priorSession": {
@@ -307,19 +307,19 @@
         "close": 92.988,
         "date": "2026-11-30"
       },
-      "ts": 1796115038,
+      "ts": 1796134450,
       "source": "yfinance"
     },
     "EURUSD": {
-      "price": 1.0917,
+      "price": 1.0892,
       "prev": 1.0933,
-      "change": -0.0016,
-      "pct": -0.148,
+      "change": -0.0041,
+      "pct": -0.377,
       "todaySession": {
         "open": 1.0886,
-        "high": 1.0921,
+        "high": 1.0928,
         "low": 1.0885,
-        "close": 1.0917,
+        "close": 1.0892,
         "date": "2026-12-01"
       },
       "priorSession": {
@@ -329,19 +329,19 @@
         "close": 1.0933,
         "date": "2026-11-30"
       },
-      "ts": 1796115039,
+      "ts": 1796134451,
       "source": "yfinance"
     },
     "BRENT": {
-      "price": 89.21,
+      "price": 91.32,
       "prev": 95.66,
-      "change": -6.45,
-      "pct": -6.743,
+      "change": -4.34,
+      "pct": -4.537,
       "todaySession": {
         "open": 88.0,
-        "high": 90.09,
+        "high": 91.32,
         "low": 87.89,
-        "close": 89.21,
+        "close": 91.32,
         "date": "2026-12-01"
       },
       "priorSession": {
@@ -351,19 +351,19 @@
         "close": 95.66,
         "date": "2026-11-30"
       },
-      "ts": 1796115039,
+      "ts": 1796134451,
       "source": "yfinance"
     },
     "WTI": {
-      "price": 83.58,
+      "price": 85.33,
       "prev": 82.4,
-      "change": 1.18,
-      "pct": 1.432,
+      "change": 2.93,
+      "pct": 3.556,
       "todaySession": {
         "open": 82.55,
-        "high": 84.4,
+        "high": 85.35,
         "low": 82.29,
-        "close": 83.58,
+        "close": 85.33,
         "date": "2026-12-01"
       },
       "priorSession": {
@@ -373,19 +373,19 @@
         "close": 82.4,
         "date": "2026-11-30"
       },
-      "ts": 1796115040,
+      "ts": 1796134452,
       "source": "yfinance"
     },
     "GOLD": {
-      "price": 3675.6001,
+      "price": 3666.6001,
       "prev": 3665.8,
-      "change": 9.8,
-      "pct": 0.267,
+      "change": 0.8,
+      "pct": 0.022,
       "todaySession": {
         "open": 3653.0,
-        "high": 3678.3999,
+        "high": 3704.0,
         "low": 3613.1001,
-        "close": 3675.6001,
+        "close": 3666.6001,
         "date": "2026-12-01"
       },
       "priorSession": {
@@ -395,19 +395,19 @@
         "close": 3665.8,
         "date": "2026-11-30"
       },
-      "ts": 1796115040,
+      "ts": 1796134452,
       "source": "yfinance"
     },
     "SILVER": {
-      "price": 44.15,
+      "price": 43.91,
       "prev": 42.918,
-      "change": 1.232,
-      "pct": 2.871,
+      "change": 0.992,
+      "pct": 2.311,
       "todaySession": {
         "open": 43.18,
-        "high": 44.215,
+        "high": 44.68,
         "low": 42.77,
-        "close": 44.15,
+        "close": 43.91,
         "date": "2026-12-01"
       },
       "priorSession": {
@@ -417,19 +417,19 @@
         "close": 42.918,
         "date": "2026-11-30"
       },
-      "ts": 1796115041,
+      "ts": 1796134453,
       "source": "yfinance"
     },
     "COPPER": {
-      "price": 5.618,
+      "price": 5.625,
       "prev": 5.462,
-      "change": 0.156,
-      "pct": 2.856,
+      "change": 0.163,
+      "pct": 2.984,
       "todaySession": {
         "open": 5.554,
-        "high": 5.631,
+        "high": 5.6405,
         "low": 5.516,
-        "close": 5.618,
+        "close": 5.625,
         "date": "2026-12-01"
       },
       "priorSession": {
@@ -439,19 +439,19 @@
         "close": 5.462,
         "date": "2026-11-30"
       },
-      "ts": 1796115041,
+      "ts": 1796134454,
       "source": "yfinance"
     },
     "BTC": {
-      "price": 60765.9805,
+      "price": 60461.1484,
       "prev": 59535.6602,
-      "change": 1230.3203,
-      "pct": 2.067,
+      "change": 925.4883,
+      "pct": 1.555,
       "todaySession": {
         "open": 59542.0078,
-        "high": 60790.8633,
+        "high": 61414.0469,
         "low": 59228.4258,
-        "close": 60765.9805,
+        "close": 60461.1484,
         "date": "2026-12-01"
       },
       "priorSession": {
@@ -461,19 +461,19 @@
         "close": 59535.6602,
         "date": "2026-11-30"
       },
-      "ts": 1796115042,
+      "ts": 1796134454,
       "source": "yfinance"
     },
     "ETH": {
-      "price": 1699.54,
+      "price": 1696.0,
       "prev": 1663.0746,
-      "change": 36.4655,
-      "pct": 2.193,
+      "change": 32.9254,
+      "pct": 1.98,
       "todaySession": {
         "open": 1663.2502,
-        "high": 1705.4445,
+        "high": 1718.0024,
         "low": 1653.0588,
-        "close": 1699.54,
+        "close": 1696.0,
         "date": "2026-12-01"
       },
       "priorSession": {
@@ -483,7 +483,7 @@
         "close": 1663.0746,
         "date": "2026-11-30"
       },
-      "ts": 1796115042,
+      "ts": 1796134455,
       "source": "yfinance"
     }
   }
