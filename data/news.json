@@ -26,7 +26,7 @@
     },
     {
       "src": "ET Markets",
-      "title": "US Stock Market Live: Stocks surge, Nasdaq jumps about 4% as tech powers rally",
+      "title": "US Stock Market Highlights: Nasdaq rockets 4%, S&amp;P 3% as tech leads market rebound",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-accenture-micron-nvidia-broadcom-intel-amd-chip-earnings-wall-street-futures-treasury-yield-fed-rate-hike-jobless-claims-housing-data-brent-oil-price-news-17th-december-2026/liveblog/136823094.cms",
       "pubDate": "Thu, 17 Dec 2026 18:36:35 +0530"
     },
@@ -62,6 +62,12 @@
     },
     {
       "src": "LiveMint Markets",
+      "title": "US Treasuries Plunge as Haven Demand Wanes and Stocks Climb",
+      "link": "https://www.livemint.com/market/us-treasuries-plunge-as-haven-demand-wanes-and-stocks-climb-11797543024697.html",
+      "pubDate": "Fri, 18 Dec 2026 03:00:24 +0530"
+    },
+    {
+      "src": "LiveMint Markets",
       "title": "Stocks surge, Nasdaq jumps nearly 4% as tech rally heats up",
       "link": "https://www.livemint.com/market/stocks-surge-nasdaq-jumps-nearly-4-as-tech-rally-heats-up-11797537541169.html",
       "pubDate": "Fri, 18 Dec 2026 01:29:00 +0530"
@@ -83,12 +89,6 @@
       "title": "Paytm shares in focus: Allahabad HC stays  \u20b9704 crore GST demand against subsidiary; here's what investors should know",
       "link": "https://www.livemint.com/market/stock-market-news/paytm-shares-in-focus-allahabad-hc-stays-rs-704-crore-gst-demand-against-subsidiary-heres-what-investors-should-know-11797531126085.html",
       "pubDate": "Fri, 18 Dec 2026 00:14:58 +0530"
-    },
-    {
-      "src": "LiveMint Markets",
-      "title": "Moderna shares surge 28% to 5-year high after cancer vaccine trial update with Merck; stock rallies over 800% in 2026",
-      "link": "https://www.livemint.com/market/stock-market-news/moderna-shares-surge-28-to-5-year-high-after-cancer-vaccine-trial-update-with-merck-stock-rallies-over-800-in-2026-11797529681404.html",
-      "pubDate": "Thu, 17 Dec 2026 23:24:42 +0530"
     },
     {
       "src": "CNBC TV18",
@@ -122,34 +122,34 @@
     },
     {
       "src": "Google India News",
-      "title": "SJVN share price zooms 12% on heavy volumes, clocks biggest single-day rally in months; time to buy or book profit? - Livemint",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOdDJXVzlnUkhmdmFxMmk3b1pQYWYyNE1NaWhLMndrRTRaMHFKemk3OFNFeVlEeG5pQkJmNFpoeUdlSlB6V0VOU1YwNTZVaTF2R2Z2U0lWQlhYaTJWdncxOENpU1NPODFLTExnY081NVBac3NHaXVIVHlOUjBlRi1mcl94YjBId1JWaV9Jc1ZieFc0ZnZjeFJwekN4TVkyeFNUNUpxQllzZHRJb1R3T1RqTW9zSGpDTkF4eDJTQ3Uzd0NlUkdqT25sMGtTc043LTBRQTlmdGRPRlNCNG9NTWZ0MWVITDNjbEtLMi1tOWRXMlptSGpYYnptSkkyODRkWE1aeTZVNTM5X0VLMkZqZlRiZ3ZYa2FzaXBC0gGeAkFVX3lxTE9PZmJ3NnRqWEhPNEpCUlE5aTFIMmtva1dGcFhBbEpVMEJUdGdZU18xOFI4Mm5fU1pmNjZ2NWNpZl9oT1BFS3RfTXc1SzQ3d1N0Y2o3eHhob2tiMzY2cXRvTU91dmxHOG1BSGJ6azBTX3lQeXlWQWtiM19mYVd4TVc5RDN3Ri1CZm1mMWJSNUlPN0ExanQxY0pKQWoyX21mR2pCZG4zYTBfMGQ1VWxELUdPZk5oZFdWeHVrNThnMU1KdHgyOF9uejhEWlBmNVlxcXJTY3ZuckYtLXZiM1RkT2xXTnZNWk5aTHNBbmdwejhIaVI4ejU2QTMxN1JRSDQ1ci1tdHhlTnc4UFJ6T1NYM2piWm44VDBqQURrMHd2T2c?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 20:55:33 GMT"
+      "title": "Sensex snaps 3-day slide on buying in healthcare, bank stocks, optimism over EU trade deal - Daily Excelsior",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYzFmMFpERDR0a2pRMUdmVlMzWWJKblpybVVRWjRsQVdGWDRhSW5lb0l1YllYN0Vjb0dnYTd4d3dkeUpIMVZWMFZ0anp4czRsVEN0WlFXWUdpWW5sOTR1VURSaURaYmMySTJYellLbWNZQWdoaWVNa1R5c3k2UnNZNDEwVWhjNllMUTFPRV9LMjhzYWtQUXBTWHJiSVlLSFY3MlVrUXRzLTR5TGh1Nm15eGExVzB0aDd1ZjM5S9IBwAFBVV95cUxPcWtlWjFTc29PMmdZNTd1Tnp3bUxLMWZYbTNYeWowbFJFUVIxVi1zR1JwRmxtOEJISFVYZDZBYUQtMmFHX1JqUVdTNEF6c3VRbWQwd2pJeG9WVmxDcE9NZDFhQlNNQ21pc0JuR1VDUXRWSE9mQUZQYk9lZWR6UUtrVmNmRWVUSGdIVU5aLVZ5bDh3M0dBcWlPYmo3bmRfWmMtRTA3RUphNk42UnNXLTV2TmlBRXRXd09xbER0S2xNdjA?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 22:33:44 GMT"
     },
     {
       "src": "Google India News",
-      "title": "HDFC Bank Shares Slip After ESG Rating Disclosure - BW Businessworld",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTHVSSjdUcGVyMXZXN0hUTy1ObG1GY1NEc2VVdExMVVJ6UjVfNWU2dmJsWWdZMnpVanZDcTh4TDJxN0kwOUU4UkxmcUh0TWhDTVphcjhWUzNHZUY0aThOSXVzRTViNzVoUXgxLXZsQXpha1lQUUFTV1ZfRE5ia1JrcFJhVzN5amVaUFMtNVZKRzZGRVVjSllGUA?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 21:18:06 GMT"
+      "title": "Megatherm Induction Approves \u20b920.02 Crore Warrant Issue - Multibagg AI",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYkJObVp5QUhTNEVaaVVWSjFvRzJLMVBjZDBzVUdNbi1EbGF4TEpMRjBoSXdPTHVfWjNaQkx2VVFvWjVhN2RPNFcyUUtha1BhTHpFYnVLbWFrUDUxY1paelZQTjlBR2JjWjMxc0U5TUpHX1RWX1p3ckdTc2o0QklXemg2bk14STlTazlF?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 22:36:59 GMT"
     },
     {
       "src": "Google India News",
-      "title": "Signpost India wins Rs 650 crore exclusive advertising rights order from BMRCL - scanx.trade",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWZYWWhPV21mNlE2ZTJKODN5SWFpaEZLSGVmcU9wdmVJWF8weHlwc3Bmc0JTTTNadU9tQVZqU0VONzBuNV9JSnhaanFReVBiYjRGMllsd1c1dGlSQUxNU09Kc3pEMUJkMndvNFVncENFbTBOWUJIeTA1X3JabUlvZEdleFI5X1FuakZiemdpaHRORXJBWGVwZ1Z2T1NUY202cFoyYWRDRDcyejZVRk80Sk9pWjR2d2VZWVRidGZrc3Nxdw?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 20:39:18 GMT"
+      "title": "Kwality Wall\u2019s to buy 64% stake in Go Zero for Rs 430 crore - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVWRHN005UTRvVGpKSnUwSkRZdHkxa1NYNlIyUVY4Y29TMEZyOVhzbDhSRnk5UWNwV2p2RHE5T09mcU1CYXc4YnphdWE0ZlBaNlZXTHFoaXpXSUlCakM3eGxhSnR3NmZGd0oySUNFb1c1N245RTNPUG9STFdNZm8yQVdtd2pKbnJ3YVc5THVUeHltZ2taME1CMHIyQjZoNjdzYmsySVBWblpOem5TdUdTUi01RENPRUVPd045QldFZnZXRmE4azNEWVBPeDlza3FnSEpGekJObnRwMUHSAeABQVVfeXFMT2V2S3g1NFo4U1lHenFCRDA3Tkg2REh3bHVxUEZKTUNDUXFHZ2tKNjN4bVNhaHppLVZTUkJWd2F1VXMwcUdyVDdiYkk3NVhwWnZwcHJlR0pjejVuUWNkTXh1QU1MZUJRU2NrLUJlWWN6RTF5T082SVo2YkJtMjlLN0RIZk4zaTNYXzRPR3YxODdzVkpsOEtlOURudGFhZzh1bjFucmFzZWMzMEJSdUJjbnlBd1pDU3BEZUozOHNUUWd6TDdmNTJfcnZhdk1uMDg1VVpzbWxDNHFLT3hnLVhkUlo?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 21:52:00 GMT"
     },
     {
       "src": "Google India News",
-      "title": "IBN: SEC Form 6-K filed by ICICI Bank Limited - Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMXhDS0x4Z25hMkVvNlNsdzl3S0RNNEdhVEVOWndYVE5paHZHS2FVT2s4MWl2YkFmT01mQUl1LURiWlctVU4xOUd6VkNTcDZ6cUVrTkVQSUFPOHFYb0laRjFkV0JhMkxRTDE1b1VEbkZWbzRFeWZ0YUJjNnhJOHBSaXV4TDE0QQ?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 21:09:38 GMT"
+      "title": "How Investors Are Reacting To BofA Stock After India Credit Stake Approval - Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQazNWRnBRWDZJbURFZFI2d3JvNjJVOEVfQXpZVXd1dmpnVW9LYWFnUmx2ajZoTHdmcDZqQkhLU1FKZnFVb0ticGZXUW5TaUlJY0pWcElsVFlIc3RGNk5uS1B2dEE4Z0xDc1FFZUlhYzlnLUF2eGZwczVOTFROMERfR2l0UlRZWlBUeW9ZV1ZER0VEZXJ2N3ZwR0szWnlTX3hwOVNNM0NtNTYwOHBHX1JmVVBscHlVSFJXMHJReU5OQTE1S1BSQVHSAcsBQVVfeXFMTU5iRUNSTnJ3amRIMUY4OVFwQ2RaVlJEbng2MHY2V2lxRFVHRF83T2pnanJBSjJkeVNYMU13cXBnTWNtNENtNzROS0t0cUF4Q3ZBc0xLcFdHbmN2Z3N3UjhZUnlRTmF1OTVyN1M4aFlpNVlWaXdKX2RCcl9mVDZ0elBpUzRLQ3A4bWI1YkVlejNFdlJXaTVGeHZFVTVtMC1iX1o1VXlSeFlLNVBpUmljMG44dGw3ZTZpcm1KM1ZfdmpKVGxwOXNfcFQ4cVU?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 22:11:21 GMT"
     },
     {
       "src": "Google India News",
-      "title": "Why is AMD stock rallying more than 10% on Thursday? - Invezz",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTUo4MjU5WWt1QV9lWlZKRmJ5SERrQkhhZmJlQTM2d2tuQWpsTXdEODA4MTdLWVRGMVE4dGp6UlFzLXlobTE4SGk4d0FXMlo0ZGhWek9WeXF5RHBPRzlmcVpTQmMzd3l1NjVZRzZRV0J5U0lCRm9FOV9tVXhXYUhwUnpVUHRLckNpWkcycTFPN0I1Y1pnQWxHSDFROTE?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 20:49:57 GMT"
+      "title": "Nasdaq jumps 4.1% as Nvidia leads Wall Street rally, chip stocks surge - Invezz",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU0dBdEVhVF84cEREbHItQ2JheG04dUpCSUYwc0tQQ3Y0anhweTJKMUNMX096SGlJb2g3dU9XdEZ6SlhrVVpMbjBIV1hiWHF2eEZBQW9wYzFaT1M2Y3hkTVZkSm9ZX3UyUVYwTk5BM1NWTWZ4VDF0c1RHY21XczNKdGhJTTRrTzF2bGhWSTZXem9xZXBiV2J3bTdrTGlfU0QxMy1XMmZNUUpheHVfNVpfeVQ0Zw?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 21:42:05 GMT"
     }
   ],
-  "fetchedAt": 1797542332
+  "fetchedAt": 1797547291
 }
