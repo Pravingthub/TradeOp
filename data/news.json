@@ -2,13 +2,19 @@
   "items": [
     {
       "src": "ET Markets",
+      "title": "Global Market Today: Asian stocks muted in early trade after US rally",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-muted-in-early-trade-after-us-rally/articleshow/136936040.cms",
+      "pubDate": "Tue, 22 Dec 2026 06:22:21 +0530"
+    },
+    {
+      "src": "ET Markets",
       "title": "From Fed rates to quantum fears: 5 forces hitting crypto",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/from-fed-rates-to-quantum-fears-5-forces-hitting-crypto/slideshow/136928090.cms",
       "pubDate": "Mon, 21 Dec 2026 21:34:48 +0530"
     },
     {
       "src": "ET Markets",
-      "title": "US Stock Market Live: US stocks rise as megacap rally offsets chip weakness",
+      "title": "US Stock Market Highlights: US stocks post fourth day of gains as Alphabet, Meta climb",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-alphabet-meta-micron-chip-ai-china-export-brent-crude-oil-inflation-fed-rate-hike-prices-december-21-2026/liveblog/136922851.cms",
       "pubDate": "Mon, 21 Dec 2026 18:03:58 +0530"
     },
@@ -23,12 +29,6 @@
       "title": "Patanjali Foods among 7 stocks that hit 52-week low and slipped up to 24% in a month",
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-among-7-stocks-that-hit-52-week-low-and-slipped-up-to-24-in-a-month/slideshow/136921105.cms",
       "pubDate": "Mon, 21 Dec 2026 17:10:56 +0530"
-    },
-    {
-      "src": "ET Markets",
-      "title": "Rupee falls 4 paise to close at 92.42 against US dollar",
-      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-4-paise-to-close-at-92-42-against-us-dollar/articleshow/136920432.cms",
-      "pubDate": "Mon, 21 Dec 2026 16:56:35 +0530"
     },
     {
       "src": "Business Standard",
@@ -62,33 +62,51 @@
     },
     {
       "src": "LiveMint Markets",
-      "title": "AI\u2019s $1 Trillion Debt Binge Will Force Rates to Climb Higher",
-      "link": "https://www.livemint.com/market/ais-1-trillion-debt-binge-will-force-rates-to-climb-higher-11797882756089.html",
-      "pubDate": "Tue, 22 Dec 2026 01:22:35 +0530"
+      "title": "Raja Venkatraman recommends three stocks for 22 December",
+      "link": "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-22-december-11797869818567.html",
+      "pubDate": "Tue, 22 Dec 2026 06:00:48 +0530"
     },
     {
       "src": "LiveMint Markets",
-      "title": "Wall Street higher\u00a0as investors eye AI, inflation risks",
-      "link": "https://www.livemint.com/market/wall-street-higher-as-investors-eye-ai-inflation-risks-11797879079746.html",
-      "pubDate": "Tue, 22 Dec 2026 00:21:19 +0530"
+      "title": "Stock recommendations for 22 December from MarketSmith India",
+      "link": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-22-december-from-marketsmith-india-11797868634693.html",
+      "pubDate": "Tue, 22 Dec 2026 06:00:46 +0530"
     },
     {
       "src": "LiveMint Markets",
-      "title": "Carlsberg India's  \u20b93,672-crore IPO has its allotment on 22 Dec \u2014 listing date, FY26 revenue, profit and key details",
-      "link": "https://www.livemint.com/market/ipo/carlsberg-indias-rs-3-672-crore-ipo-has-its-allotment-on-22-dec-listing-date-fy26-revenue-profit-and-key-details-11797867809326.html",
-      "pubDate": "Mon, 21 Dec 2026 21:47:00 +0530"
+      "title": "Sagar Defence IPO: Can its technology justify a premium valuation?",
+      "link": "https://www.livemint.com/market/ipo/sagar-defence-ipo-can-its-technology-justify-a-premium-valuation-11797854726648.html",
+      "pubDate": "Tue, 22 Dec 2026 06:00:43 +0530"
     },
     {
       "src": "LiveMint Markets",
-      "title": "Sudarshan Chemical shares in focus as board considers bonus issue; shares rebound over 50% from March lows",
-      "link": "https://www.livemint.com/market/stock-market-news/sudarshan-chemical-shares-in-focus-as-board-considers-bonus-issue-shares-rebound-over-50-from-march-lows-11797865503422.html",
-      "pubDate": "Mon, 21 Dec 2026 20:48:04 +0530"
+      "title": "Anthropic Sinks as Investors Sell Nasdaq 100 Inclusion Rally",
+      "link": "https://www.livemint.com/market/anthropic-sinks-as-investors-sell-nasdaq-100-inclusion-rally-11797890203246.html",
+      "pubDate": "Tue, 22 Dec 2026 03:26:42 +0530"
     },
     {
       "src": "LiveMint Markets",
-      "title": "Nvidia GPU rental rates fall 7.4% in December; Blackwell prices could decline another 48% in 2027, says Jefferies",
-      "link": "https://www.livemint.com/market/nvidia-gpu-rental-rates-fall-7-4-in-december-blackwell-prices-could-decline-another-48-in-2027-says-jefferies-11797863613769.html",
-      "pubDate": "Mon, 21 Dec 2026 20:10:08 +0530"
+      "title": "AI Chip Financing Is Key Credit Challenge of 2027, JPMorgan Says",
+      "link": "https://www.livemint.com/market/ai-chip-financing-is-key-credit-challenge-of-2027-jpmorgan-says-11797889832101.html",
+      "pubDate": "Tue, 22 Dec 2026 03:20:31 +0530"
+    },
+    {
+      "src": "CNBC TV18",
+      "title": "Brent crude remains above $90 a barrel amidst persistent Hormuz attacks, Eisenkot-Trump meet",
+      "link": "https://www.cnbctv18.com/market/commodities/crude-oil-prices-today-brent-wti-strait-of-hormuz-attacks-us-iran-war-eisenkot-trump-meeting-irgc-blockade-20058509.htm",
+      "pubDate": "Tue, 22 Dec 2026 06:19:59 +0530"
+    },
+    {
+      "src": "CNBC TV18",
+      "title": "Sensex Today | Stock Market Live Updates: Nifty futures hint at a positive start after Wall Street rally",
+      "link": "https://www.cnbctv18.com/market/stock-market-live-updates-sensex-nifty-50-expiry-today-psu-banks-boi-bom-sbi-iifl-sudarshan-chem-chola-share-price-liveblog-20058508.htm",
+      "pubDate": "Tue, 22 Dec 2026 06:38:52 +0530"
+    },
+    {
+      "src": "CNBC TV18",
+      "title": "Dow Jones rallies 2,000 points in four-day rally; Morgan Stanley says 'very bullish' on US stocks",
+      "link": "https://www.cnbctv18.com/market/dow-jones-snp-500-nasdaq-us-market-rally-tech-stocks-alphabet-meta-nvidia-anthropic-morgan-stanley-target-bullish-20058506.htm",
+      "pubDate": "Tue, 22 Dec 2026 05:00:08 +0530"
     },
     {
       "src": "CNBC TV18",
@@ -103,53 +121,35 @@
       "pubDate": "Mon, 21 Dec 2026 23:15:38 +0530"
     },
     {
-      "src": "CNBC TV18",
-      "title": "Nazara Tech block deal: Promoter entities Nitish Mittersain & Mitter Infotech sell 2.28% stake",
-      "link": "https://www.cnbctv18.com/market/stocks/nazara-tech-block-deal-promoter-entities-nitish-mittersain-mitter-infotech-sell-2-28-stake-20058478.htm",
-      "pubDate": "Mon, 21 Dec 2026 23:13:41 +0530"
-    },
-    {
-      "src": "CNBC TV18",
-      "title": "Will there be a Santa Claus rally in Indian stocks? History favours smallcaps",
-      "link": "https://www.cnbctv18.com/market/will-there-be-a-santa-claus-rally-in-indian-stocks-history-favours-smallcaps-20058445.htm",
-      "pubDate": "Mon, 21 Dec 2026 22:29:29 +0530"
-    },
-    {
-      "src": "CNBC TV18",
-      "title": "Nifty Outlook for December 22: Index at key support levels but analysts flag further downside risks",
-      "link": "https://www.cnbctv18.com/market/nifty-outlook-tuesday-december-22-index-at-key-support-levels-but-analysts-flag-further-downside-risks-20058443.htm",
-      "pubDate": "Mon, 21 Dec 2026 21:33:49 +0530"
+      "src": "Google India News",
+      "title": "Stocks in news: HCL Tech, Adani Enterprises, Bank of India, IIFL Finance, Nazara Tech, Oberoi Realty and W - The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOYjM4dnFXV3dfN2E4S0c5VElXMFhJOTJsNWhUSTd2T0pBbmlla0ZCcGxLbmtXOTJJS3J4bmNwQXhlemx1NmN6YlZSNkptQjBIVUNnRFJDN0trYnhTMi1WbzAtdm1DMGp6WnF0blZzOVBFcjl0cVZPVFV2Yk95LVB2ZEV6OWoyaUI1WXpmNWYycm9UR0Q0TXctcmczVzU2bHRPNzM2SkdlZFFtTWo2eU4yOGo3bHRMTEtONFlJbTEzUmdWZTJVSmlMRmFtaWtadUhHNFh4VmFZVDlNSDJMWjhaRDg3OEEyYXlKeE55THM1b2VpU2pac21pZVJIbTN5aWVnQ2szYzlxZ3NBLUVYM2VMTFdvbXTSAZoCQVVfeXFMTndETUlEQ2VuVWFFYUdGQ2taeFh3eWx3RW1XMDliWlZob1JIZ2RrZnA2OHJIejVwWU9xMDhTQ3R1VnVQcnJxSFpsUlctUUhkQXlLTjUySGwySXBaQnNjRmthRi1nVVprOVNuU0huV3Q1bXlSZEFybDYzS2twRnRWZ2diVDFlUmpZMUhVa29aM29mYkZjejhhYUFMSUp2Sk02M0xka3FFOTlqcTZOZm94ZUJONi1tdXRiRjNqeURyejBMMzBneGxKZ0YxNU82WE5OTThlMGwwT2FfX0pwS1VKOUxJYlo0Y3NHWkVyVnhYa3VtY1FrVUJIaFBwUWo0WmR0d2MtdjBtZnNLNVB5cm5Ma0FsbTc2bTd6Zk9R?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 00:30:00 GMT"
     },
     {
       "src": "Google India News",
-      "title": "Carlsberg IPO Day 2: Subscribed 2.32x; NII demand surges 104% - scanx.trade",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbFYyUnJ1MmljMm9lVHZOeHcxU1FzVEthMkdmV3Q5X0JnQXJ5T0Mzc2lsMVNwS1g4Q2pURUt3OHBzUHp2NUxJdjEzQnJyaGNWOEtQRmRaV2VURlUtejBPS3gzSDUtdHMxY25sczFDdk8zWGdNM2I5bHlGVlYwV3A5RU9fM1RLa1dfWmtEWloxQWt2WGxsRGZlbmRRMTl4S1BVOXNtT1dLeVBfa01vZEdULWtfSzU3cHM4N21jRmRWUkNPNXhzT0dxNmhRQ1NnTjMtYUFEcUdEOFpVRjg?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 19:29:58 GMT"
+      "title": "Raja Venkatraman recommends three stocks for 22 December - Livemint",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWHJNSUdDck51a3hiQ1pHZ0tNNlRnR19QWXpJdzZTSG5ud1F2dkJvZjFuUXo5S0hSQXBJLWZGbFRJVTU2dFptVXI2OERhajZwS2xhUVNZRGgzTkNQdXMyODlsTTVyckNjVzhVUWxES3BabUhaMTBMZjZ3SllaX2VUQ1pod2NDUTRlams5MDBoUmgxSDFjQzR1X1B6VmhvNUFQUnM3bkFjNEltMk9iQUhBV0pncC1LdEFSdlZTTjBVcHN6c0VV0gHKAUFVX3lxTE5PZzRMUlFicUtRRjA0V3RkODZFZlFJVjQtbXhkdmRCTnpKeGVsaFJCVlhoQTc0bXRJNDl2WEljd1VtRWViRkFQbmdxM2xPVFIzZ3piSldrTjYwUnlJMklJQUctMVhGNllfbXhtaEhlY1NwTmpQdDdWbmV4REVwSWJveHJIWlF2WGxlRkVWRU1XM2c1OHZISHl5Q1ZSS1NOU3pMNWViTk1vODI2RWQzeE45VDljcy1jVHVrcEhXTHEtTlc5dlBCT0ZCNlE?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 00:30:48 GMT"
     },
     {
       "src": "Google India News",
-      "title": "India's Real Estate Investment Falls 29% To $7.5 Bn, Domestic Share Hits 57% - BW Businessworld",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcTV4MUdZNG1tdHZiMmhuSlF1N3ZGUXpMMmN0NkZBU2FJMnlaNnZIeTc1YmhDdTZDcmoxRk80a1h0S3V2aHZ0bWNIOGFLRTJOa2tISjF5LXBqQ2VDSGlwU2FKODdMZ0N0Y0ZJVzNKRlg0bnJqUUd4NTRQdDJhYm9zOUMtampfb2xFejhOS0ZKdnJRVkN4eGxHMDdsdXlILW5pREhQejlJelktc0dyNDZvb1ZDS2RGbzg?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 20:24:34 GMT"
+      "title": "RBI Issues Secondary Market Government Securities Transactions Directions, 2026 - TaxGuru",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWnVQYlFJeHBFb01mSWtGOTd0aDNQZkYwUUxuSGE1cmdRb1hmSzFaaS1ReUg4RXNTUHBsMDN4Q3RmZlFsbi12VVNXX2hWV2ZvY3BON1lkd3BBNTh0b3luS3pBUlpnaGNMcHBfRndrN3p0dWREdUpKRUNyTGNxY1RBVzdENlJtZ3NkNXVHZ3BGSUpJcHRvODhXR09uTGdRQ3BSRGtWX3N2SGU0UQ?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 00:58:35 GMT"
     },
     {
       "src": "Google India News",
-      "title": "SEBI board meets today to discuss market reforms - The Financial Express",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbE1vSmlOLWRCMm9Wc0RsNEhsMkhyNDVzblNoTDRuM1VHVmhxZHNqdWRNQUJ2Njl2REkwMV9KaDdzcFVsWVgzSXp3WUhQOWNHUWdTQVJpOWp0Mmp3dXAxUjFtX2RnNmdtZlpJbVZYZy1MV0UxZExPcjJqeXV2dU9IZzJDQ2JLSTBpR2x5T1hnTVJLazU0TE1wdTJkUWNVQdIBpAFBVV95cUxPRW41V3hwZ1prQng2QVhlUE9MV3luNEFYeTJ5Q2VCNVp4T2ZZWVdERUdZTTQzbHlUN2FtR1o4ZG9NMlNXT0hoQjY3NVJrZFlsLVcyUE1VRjNUYVlnTU5wby1jTDk2M2w4U0M0RE9CcTVYaHg0eFp3XzFqOUdIaFhKcWlCRlA1dzl5Nmk0amp3VkdYM2hvNVFvYzBZd3J0d2NyNzlLSg?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 19:30:00 GMT"
+      "title": "India\u2019s IPO market to end 2026 on a high with busiest December in 30 years - The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQzFxZjBKMWhsTmpmdEVWX196Nm41QXVCQzlndmpTYWhEWlpwYVpBZzBCb2xyS3NJNldrQ1MzOXI3cC1pRnpWM3ROR183a3JTdTlWalY0WXZIZFd3U0xheWYtSkVBRjM2WlkzRHd5anJpOHVEX01VampIQ00yckFBTWpCbjdxWHhGQjlLbUk5SUdicEV0dVd4SEk4a1hyMGM1d041MjgwT1lVcXVZR0NqMkZ1WUNUT3RUZHpqT0hDNnEtdlppSjNHZHZzcE43b2Z6R1pNNmFUa2E1S1IwMjhXZExkMUNadGlCeVA2dzI1ZEhfUdIB9wFBVV95cUxQWU14N0NwTHNXOEEzWWQ3c3dHSFRuUlNSSmJrQjM5MzFaQXkyVlZ0UVJ3NGx4Q042Yng0aWdWR2QxNlZJOU1BbjhPT2pKYnlISHpyUVgtQzhkQ2M0TlFzbGxHWlk2dVZwX3prN3Z2aE1LTVh3UVhXdUNhSW9BQTBnd2pfWUVZTk9QVHZ1ZUh2aFZQZmVqVkE3UWVkMVNvNnFsZkRNZmVKMmtZR2NCZkxSdlJCeC13alVIVEI1QTRfdHg0cGZjaUtQbkNQbEl3eG02Y0V2ZjR4UDZyNmJWc3RpVGVTV19BSlg4cTBtQnk4bjlxRUllWmhN?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 00:31:42 GMT"
     },
     {
       "src": "Google India News",
-      "title": "India\u2019s Astrology Apps Beat Dating Downloads, but Not In Revenue - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRnhmSGV1YUtYR1U2MV9OX2NRei12c3JNSEpJRm1fN2JkZGtob2pRTVJjeFBsSUZEcG41UWpyd1NqdV83cWpRWFdNSmg0bG1pRUozSjRnWEVMYzR5Ry1BMG5qSE1ZdFNGb3dxSldaRlJXT0RPMkJROElHTXNMQW16WjhvS0FzOHNUUUdRUUtUWkl5OVlULUxkWg?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 19:35:10 GMT"
-    },
-    {
-      "src": "Google India News",
-      "title": "Silver Rate Today in Seoni (22 Dec 2026) - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84NWhDeG9uLUo5M1VEdzdFQ29GYWJCSkxSWUhndnJJQlVXY3l4U3JwTF83V3pZbm5oU1ZhdWZORzBIdC1ZZ1dFQ1BoX0ZudmgtWmFCZWtma1hIM2pTcTBvSXJoNXhmM2cwZS05WmhUNnRwcHc?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 19:28:01 GMT"
+      "title": "Dalal Street retreats as crude bites, PSU banks crack - The Hans India",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdXFYbTlhQjRZd1kycDBrQS00Vi1aT0piOFZDUXktekNSclotbl9MR09wQVZHQm5sTFo0SHEycHBjWTFzYkpULTY0UEo1MlVOXzN1UUp0Y1FweUZKcEhBRFBzc3luX0dCOGlZTGxIUVduYm9EazJLRERGWDdXeS01ci0zdldCcm1meUJ6Qm5QaFoyWFliblhQWFVyRHhyMVnSAaQBQVVfeXFMTkxlcXNYZ0FMQ2QzNHBaNFJHTzZ5RGlyN3pNZ19ReVM1VVdSWlh0Ni10UGdRbHRNZUIyQXNaa25TdXR6ZGRSV1lJLXQzMGJKc1ZtM08tS1JVV2Z5NW1zZ2ZXMy05TzZpT2wyS2tXM3JiSnpwLXVjbXptTDk2Mm9MVW9kb0puM1pLQld4SFhRU0FkV3VUalRKckdnXzduX0ZOMm9sWG8?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 00:14:31 GMT"
     }
   ],
-  "fetchedAt": 1797884822
+  "fetchedAt": 1797901984
 }
