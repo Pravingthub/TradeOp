@@ -1,125 +1,95 @@
 {
   "items": [
     {
-      "src": "ET Markets",
-      "title": "Market Trading Guide: Cyient, BEML among 4 stocks to buy on Wednesday for strong returns",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-cyient-beml-among-4-stocks-to-buy-on-wednesday-for-strong-returns/slideshow/136956195.cms",
-      "pubDate": "Tue, 22 Dec 2026 20:51:44 +0530"
-    },
-    {
-      "src": "ET Markets",
-      "title": "US stocks fall as chip export bill revives AI trade concerns, Nasdaq drops 1.4%",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sp-500-nasdaq-open-lower-as-chip-export-control-bill-hits-ai-trade/articleshow/136955047.cms",
-      "pubDate": "Tue, 22 Dec 2026 20:06:47 +0530"
-    },
-    {
-      "src": "ET Markets",
-      "title": "Sebi to probe SpiceJet auditors resignation, Chairman Tuhin Kanta Pandey says",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-to-probe-spicejet-auditors-resignation-chairman-tuhin-kanta-pandey-says/articleshow/136955039.cms",
-      "pubDate": "Tue, 22 Dec 2026 20:05:20 +0530"
-    },
-    {
-      "src": "ET Markets",
-      "title": "US Stock Market Highlights: Nasdaq falls over 1% on chip-export curbs, Nvidia downgrade",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-intel-broadcom-amd-micron-microsoft-apple-meta-us-stock-market-today-chip-stocks-export-controls-ai-trade-pce-inflation-data-federal-reserve-interest-rates-treasury-yields-wall-street-news-22nd-december-2026/liveblog/136952917.cms",
-      "pubDate": "Tue, 22 Dec 2026 18:36:47 +0530"
-    },
-    {
-      "src": "ET Markets",
-      "title": "Waaree Energies among 11 stocks that hit 52-week lows and slipped up to 22% in a month",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/waaree-energies-among-11-stocks-that-hit-52-week-lows-and-slipped-up-to-22-in-a-month/slideshow/136952209.cms",
-      "pubDate": "Tue, 22 Dec 2026 18:07:44 +0530"
+      "src": "LiveMint Markets",
+      "title": "Vedanta Aluminium  \u20b93,400 cr buyback: Anil Agarwal-led firm's shares fall 3% from day's high; offer price, record date",
+      "link": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-3-400-cr-buyback-anil-agarwal-led-firms-shares-fall-3-from-days-high-offer-price-record-date-11797998604589.html",
+      "pubDate": "Wed, 23 Dec 2026 10:02:07 +0530"
     },
     {
       "src": "LiveMint Markets",
-      "title": "Gold Drop Extends as Traders Weigh Energy-Driven Inflation Risks",
-      "link": "https://www.livemint.com/market/gold-drop-extends-as-traders-weigh-energy-driven-inflation-risks-11797977297084.html",
-      "pubDate": "Wed, 23 Dec 2026 03:38:16 +0530"
+      "title": "Dividend record date alert for Bambino Agro, Digital Fibre, Intelligent Supply Chain shares | Check amount",
+      "link": "https://www.livemint.com/market/stock-market-news/dividend-record-date-alert-for-bambino-agro-digital-fibre-intelligent-supply-chain-shares-check-amount-11797997956498.html",
+      "pubDate": "Wed, 23 Dec 2026 09:49:23 +0530"
     },
     {
       "src": "LiveMint Markets",
-      "title": "Bitcoin Rallies After Anthropic Research on Quantum Threat",
-      "link": "https://www.livemint.com/market/bitcoin-rallies-after-anthropic-research-on-quantum-threat-11797976079200.html",
-      "pubDate": "Wed, 23 Dec 2026 03:17:58 +0530"
+      "title": "Oil Declines After Trump Says No Immediate Plan to Strike Iran",
+      "link": "https://www.livemint.com/market/oil-declines-after-trump-says-no-immediate-plan-to-strike-iran-11797998909688.html",
+      "pubDate": "Wed, 23 Dec 2026 09:38:29 +0530"
     },
     {
       "src": "LiveMint Markets",
-      "title": "US yields subdued as oil climb offsets drop in stocks",
-      "link": "https://www.livemint.com/market/us-yields-subdued-as-oil-climb-offsets-drop-in-stocks-11797968560014.html",
-      "pubDate": "Wed, 23 Dec 2026 01:12:39 +0530"
+      "title": "European Gas Edges Higher as Traders Weigh Mideast Developments",
+      "link": "https://www.livemint.com/market/european-gas-edges-higher-as-traders-weigh-mideast-developments-11797998862423.html",
+      "pubDate": "Wed, 23 Dec 2026 09:37:42 +0530"
     },
     {
       "src": "LiveMint Markets",
-      "title": "Gold, silver prices fall on MCX: Why are bullion rates declining? Key factors investors should watch",
-      "link": "https://www.livemint.com/market/commodities/gold-silver-prices-fall-on-mcx-why-are-bullion-rates-declining-key-factors-investors-should-watch-11797958398424.html",
-      "pubDate": "Tue, 22 Dec 2026 22:55:15 +0530"
-    },
-    {
-      "src": "LiveMint Markets",
-      "title": "Sebi to examine fund managers' compliance with mutual fund rules in Sagar Defence IPO",
-      "link": "https://www.livemint.com/market/ipo/sebi-to-examine-fund-managers-compliance-with-mutual-fund-rules-in-sagar-defence-ipo-11797949089342.html",
-      "pubDate": "Tue, 22 Dec 2026 21:57:40 +0530"
+      "title": "Christmas pick by Sumeet Bagadia: This large-cap stock may rally 15% after breakout; check target price",
+      "link": "https://www.livemint.com/market/stock-market-news/christmas-pick-by-sumeet-bagadia-this-large-cap-stock-may-rally-15-percent-after-breakout-check-target-price-11797996570126.html",
+      "pubDate": "Wed, 23 Dec 2026 09:14:10 +0530"
     },
     {
       "src": "CNBC TV18",
-      "title": "Record FPI inflows mark a turnaround for Dalal Street, but risks remain in 2027",
-      "link": "https://www.cnbctv18.com/videos/market/foreign-investors-record-fpi-inflows-indian-equities-november-2026-20059194.htm",
-      "pubDate": "Wed, 23 Dec 2026 00:01:07 +0530"
+      "title": "Market dips offer opportunities in defence, CDMO pharma and metals: Deven Choksey",
+      "link": "https://www.cnbctv18.com/market/deven-choksey-defence-pharma-gold-financiers-iifl-finance-sun-pharma-cipla-divis-dr-reddys-laboratories-market-analysts-correction-cdmo-financial-stocks-alpha-article-20059286.htm",
+      "pubDate": "Wed, 23 Dec 2026 10:06:08 +0530"
     },
     {
       "src": "CNBC TV18",
-      "title": "Punjab and Sind Bank detects attempted cybersecurity incident, says no financial loss",
-      "link": "https://www.cnbctv18.com/market/stocks/punjab-sind-bank-share-price-detects-attempted-cybersecurity-incident-says-no-financial-loss-20059191.htm",
-      "pubDate": "Wed, 23 Dec 2026 00:01:43 +0530"
+      "title": "Sillverton Industries shares list at discount despite 7.48 times IPO subscription",
+      "link": "https://www.cnbctv18.com/market/sillverton-industries-ipo-listing-share-price-debuts-at-discount-issue-subscription-20059280.htm",
+      "pubDate": "Wed, 23 Dec 2026 10:04:33 +0530"
     },
     {
       "src": "CNBC TV18",
-      "title": "Top business stories: Markets under pressure, SEBI's regulatory reset and cyber risks",
-      "link": "https://www.cnbctv18.com/videos/market/top-business-stories-markets-sebi-regulatory-changes-cyber-risks-20059187.htm",
-      "pubDate": "Tue, 22 Dec 2026 23:34:01 +0530"
+      "title": "Ananya Birla-led Svatantra Microfin makes muted stock market debut, lists at 2% premium",
+      "link": "https://www.cnbctv18.com/market/svatantra-microfin-ipo-listing-share-price-ananya-birla-led-company-makes-muted-stock-market-debut-premium-nse-bse-20059276.htm",
+      "pubDate": "Wed, 23 Dec 2026 10:03:38 +0530"
     },
     {
       "src": "CNBC TV18",
-      "title": "Lemon Tree Hotels signs 42-room Keys Lite property in Maharashtra's Sangli",
-      "link": "https://www.cnbctv18.com/market/stocks/lemon-tree-hotels-share-price-signs-42-room-keys-lite-property-in-maharashtras-sangli-20059178.htm",
-      "pubDate": "Tue, 22 Dec 2026 23:31:23 +0530"
+      "title": "Explained - Why Premier, Waaree Energies, IREDA gained up to 9% on Wednesday",
+      "link": "https://www.cnbctv18.com/market/premier-energies-waaree-ireda-rec-pfc-share-price-rebound-pm-surya-ghar-portal-allocation-supplementary-demand-for-grants-impact-20059310.htm",
+      "pubDate": "Wed, 23 Dec 2026 09:58:05 +0530"
     },
     {
       "src": "CNBC TV18",
-      "title": "Ion Exchange India bags \u20b9199 crore order from Adani Power",
-      "link": "https://www.cnbctv18.com/business/companies/ion-exchange-india-bags-rs199-crore-order-from-adani-power-20059170.htm",
-      "pubDate": "Tue, 22 Dec 2026 23:25:25 +0530"
+      "title": "Deven Choksey prefers defence stocks, sees growth in CDMO pharma; cautious on IIFL Finance",
+      "link": "https://www.cnbctv18.com/videos/market/deven-choksey-defence-stocks-cdmo-pharma-iifl-finance-vedanta-aluminium-market-analysts-20059319.htm",
+      "pubDate": "Wed, 23 Dec 2026 09:47:05 +0530"
     },
     {
       "src": "Google India News",
-      "title": "2 solar stocks with 30%+ ROCE and 125%+ profit CAGR. Cheap after a Rs 62,000 cr wipeout? - The Financial Express",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWEhobzRFTlVqMXppRjNMMnRGQjBXa2c3YnNCTTdWVEh5YXZnWWphdEFoNnpKdDR0WkhYRkE5UUhDbHdWTkFjdjFWVG1lcS1tRklhYlNFNm5LdE5WTnBGNVJ4ZkpSQ3NhVUk4V0lGRThoTWYzVUZwU0lhbU0zVzVSQTBrYmdHc3NJdDk0RmNNeTR2YmlVeFU4b1c2cV9aRXFXV1RKRy1MTDV0SG1ZVzlTbktqcG91TmZKM1BkWHlqYmx3RHl3Zi1NVkhDTEN0SUFSS2dLSHhpWG5mcWE0anfSAeQBQVVfeXFMT2QyLThhczlXTlhheWdwZkFZTzNaS09NZEV6Rm1GOFhrZ1QwM3Mxd1hnMlFGUjRic3ZBSzhQYXlaU2ROU3pTSTF0bUJINnRLOFBfMFhjdFo1TFJZN3RzaTc3UmtYR2VVYk5QQThGTzdJZ2xfR0hqeXp0REdZVTVDd1hSSVVJTFdsZFpDR0RKbFdxVXZWdm1ZRGgyOElKcjNDMTFHaUhvODdrVGxDRlU1Z0RkS3dGeUJPVVA0clNMR1dZQVpJYy1XYWhNcU5WMDNCWEp5UEEzdWh5V1l6dzFESHNpMVJI?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 23:35:00 GMT"
+      "title": "Stock Market Today Live: Nifty 50 Opens Below 25,400; Sensex Sheds Over 200 Points; TechM Slides 3% - NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa2xOS05yTWZyY3dDQTYwMXIxY1dpV1Rram5zRXVfdXJRQ3J1cDJnMnh6dTRwLVotZXZoRWs1bDBTcTNTT3BVZERsNHVLelpCdWJqQTNRVzVxQ05kUTNmZ3QzMDVUdDlKa1JmZkFpRmtpYjM4LWdWRmpTUEI3aVk0cWIxSVFwRS0yUWJjT2Z6aTdLX2x5Rjh4ZlhqeXl2cV9pQ2JuNm5kOFRVNDF5U0o3SEgxTE5xcEZMdnBNSVd6VllWZ9IBygFBVV95cUxQTnFaaHQtbVNTVGJlNW80eFJZYmNLWnRqb2ZycFVJMVNreDdBckNYbU9keDJuazg2S204MDhGZ3hsYVIwcWRoLUl5UVV2allUc2RWNXFMVWNDRXZmU3Z5eEJaRzg5RXRDbExqcHM0QnRzNUo3TE1sYjM4eGJTSzdfQmZQUWU1azJndnAxbkJFYngzOTRKQy1sUHZkOW5jY3VMcmI4R3dqRm9aS3VPTVN2R3REMFA5QXZ5TlViZ2hvbC1ZNzJEM280OWpB?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 03:50:14 GMT"
     },
     {
       "src": "Google India News",
-      "title": "Ten Stocks To Buy Today, Dec 23: L&T Tech, Divi's Lab, Physicswallah, OYO, And More - NDTV Profit",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWVhsZ1F5N24zVVZGbVl3eElVNFN4T2twWmJZdXFtckVpajdIa0Jxb3EtZTVQUTRvcHppSEFrd1Z1blZ0S0dfUEt3cHdQN0hCWndJX1lLcEhkUmlacnd6X1dpMUZ1WHJOcFMtQ1FNcWljVGpQQ2ZLLWxaQ0gzMmlDc3JkRXQ0QXVpZ0dsTWZ3VUtKcnVZNWM1ei13aWFJMHNjcHVoWmh1YWVqVm4tUWpualRicjIxMXBNZDZZdG5odlZYVkN6VGZuM21UNU5iTTlaZEJidDR3RXFJMlh4YkJHdDVuQWN5aExtM2fSAfIBQVVfeXFMTk53MTZkejl5SjZtYjZmTG1USldSN0Q5bnF5MU9NUnRzTGtTRUFDbXRFTHVQZ3dqZTI4SHI0WTdTNm9fd2l3QXhNYjhLZVNDcmpVdDByMkttazdUYzZfUlQ0d2NhdlNyZG1ZSkxzdnBKZHNNSFA1eHlFZVJ1a2pleVRuM1lVU01YQVNEM2dmRW5STmFFLU1zSmpPa2k0alpfcC1JeWdMQXN5LVZQOGkxdTNHSHowaTJGU3BldG9PU09kSlJrY2NubVktRmliRzk3aTFxRDJXdDdnYmpvZk5LNFdnZ09meGtvVkFmYUJjeTFFZ1E?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 23:30:03 GMT"
+      "title": "India stocks, rupee, bonds, swaps, call at 10: 00 a.m. IST - marketscreener.com",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeVRvRkJKTDV4OEpzdzhieVFpNXVKM1NNaXgtVlBiSTlZRXUwYjRMbkV4dExZc2EyaGFOeWFHSVJpNWwwR3drZ0Y1NlNsR2Z5TzA5czBrOGVlSEoyMl9Xdkg2U1NLeUNTZERranl5VVRlNGxEY0xDOVNSSmRvazdha0ZYRVlYYTZHMW9nT3Z2RENkS0p3b2VCV0p5Wmtpejc1dnhBQk90LXc?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 04:41:13 GMT"
     },
     {
       "src": "Google India News",
-      "title": "2 food stocks are taking protein beyond the gym. One grew its brand 27x in 5 years - The Financial Express",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeWViMm5sUURBTUdtMnBQelpOVHNMNmp4VktCTWFyamtpa0RIRzVLOWtoUUlSVGowN1EtZk1FVkZOSXloVnhSQXFCUEpZSEpOXzV4YkZmVlBhYjJ3NVY0TENlTjdWQlZSTlJJbDRRckczZFptWWZCUUN4VlJtTzFySi1rTGRrakdxY0pweDktbTZ0VzltU2NfZ1JnM3BzNHBBeFkxQU5SVGNjSEhKRUNEd2hpeWhVLVJWa203NTRaVS05MlJKWEJmTVR5VkNRVnV6Z1FHeDFRUEF1clpzX1HSAeQBQVVfeXFMUGZDUll2MENrSzljSHcwc2ZkdVUzbTZmR0JQbUY2WkNmUjJndm1jY0doUVNaUEttWERCMC1Wa3I4b3ppcHNRZmNFY0t1YWtEbGd0TjFzMFJ2Ukg5TGRldFFvZ1UzaVBkUE9BbW9aLWFoaU9YUXgyQWdEWnlzazgwd2ZhUm9fN1lqSWlXOXFoSG1NSWhwWThmMDlzSHZ0M1hzLVJ4VmVPWlBoNTc0a1JnLVJueTI0aURadmlMMnpYR3B0LWxqTTlHRkRUdjFpUnU3VEx3YlBoN3dnMFBBNWpIRjlvbExw?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 23:30:00 GMT"
+      "title": "Indian Stocks Open Lower as Investors Assess Oil Prices and Rupee Weakness By Investing.com - Investing.com India",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLThCRzBXdjFEbTdvdDM1dzR6ZGNKbnJLZ3JOdjBNa1VHdXpSMWdDN0tMSDhYQUxWanMxQktRZXhoV0xHQVNhV1R6YkpKVG9zeFFRYTl0c2VMcFRWYW9iYmtQajVSY2tkRDNJODhXQXRZTEJkYkZ2VHVYM0tmZkdhWDZ5RmtoejZOZUFBakVQRGNtbkRzOXpoS194NlVNME5PWHJhYUpfMjd2YU1yU0lBZGplYlhJbU1iRDJKbV9VQndTeEF5YjF3OWVR?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 03:52:54 GMT"
     },
     {
       "src": "Google India News",
-      "title": "Happiest Minds establishes Canadian delivery hub in New Brunswick - scanx.trade",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZWdrbjNkQ2xmd1hlZHlHWjNmMjJGdXlpeDBPTlR3M0JqSXNLZ3I3QjdzY00yX2hMcEhwdkZwTVp2U3VqYkFEeUVLQS1BcmtMdXg0VHBCNGU3MkdTemxCQWYtWU5LYkNVX01UN0Rjamp6eEkxSTgyWW51ZDRxZ2ZHeUV1R0VTa01uS1hzYlJodmlGSzlBckZOdEh2Vk5wRnREd3JiLTFmV1VoSHpoRld3RkFhX2MxTU1QRzFZ?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 22:52:15 GMT"
+      "title": "Sensex and Nifty decline for 3rd straight session as banks and IT stocks drag - The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOT1pCem13ZEdESlB5NzMxVF9FOERZTUg3Mmp2dnNDNzUybVZGTkp2bTJDdWtOcFVjYjJfa3RhRmcyNjdoOUdCanktNUhyMmlFazg3ZHhWbVdHYXdpRWpocXdHUnBtYWlpZ2xEdVFEUElQQlVoNnJyRE90eW9YUXBaU2Q5alhfQ3E5eVdWVUlQSXdJX21rUHRxVERjN2xKM25nNXRxSUxHNThQRGlidkx2Y3RLeFk1eWFFSGV0SVdieFFOeE4tdUxXTTRTaGw5Zm5zWkpGdHRybGxnYlBFaVQzWUJxV3FjQdIB6wFBVV95cUxQbG5acWYtMHNoWDVJZDBVWUFFMjRWX1pMNkh0M29Nck1ZM2hBOGExcndNZ0kwd0I2Q0QwUWZiamdkUGFOVFpWZTVSZ0lvU0pyRXVQeWZiWGJ1OW8tZ1VMM2sxN3NQT2wteUZYb01Qc2FVUFpoY2M5dG1kYTdaOFQzMlQwYTQ1Q2tCM1NSNGJsZ1BHRjhyWFl3ZjBWUlVUazkyVFhqVTdXTVBBbmdIRjlhNml3eUxHcG1JekFNNGxBWnhwRm8yYnlhSzN2TWlnVTloSWxobG4taGFSVmpWSllfTTROaDg0bHVsbVlB?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 04:12:19 GMT"
     },
     {
       "src": "Google India News",
-      "title": "SS&C Technologies director sells $4.03 million in common stock By Investing.com - Investing.com India",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdkE4bUxWNGdQR0FnTExLTzgtb0pSLVduclU1MTNrU3pndlF6NzlIbjJXWW82a3I0UVVrajNDdjVtWEZMdHZwWlZqUlZrOFh0aEV5YnF3WThySXZfSHBTYlFZY2ZmUE8xcVg3bFZUX18zX3FTNWpxbFZBYVlYaVpTc2psQlRNdGRJdGx4UnA1WVROdWhkMnNfQ1VWTjRaNkwtdWhNVEFURjc2UWs0M3NRbGJDTFFFQTBkNk5BMw?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 23:38:56 GMT"
+      "title": "+53%, +47%, +45%: These Indian AI picks didn\u2019t wait for a Santa rally - Investing.com India",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN2tqWUx5UEs1TjRPVF9vZmpPbEdtS0FuMkt2QWZSZW1JNzJZeTVVODBhQmVxVkRCWi1Kal9pdzVrT1doS2JkenJPM0pyVUdEbFJ1WUNRWEdOQXpqZzNHMml2Ry0zdndIeEwwTW1wNjBSUVRNc0FTU240U3gyTHZFWUZWY3VnYUxaaGFqX2J2dVFvUHFQUTNkUzFSTk1iamo2XzNnZkYwU2xpVGNnLVc2RUs5T3p0dw?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 03:57:39 GMT"
     }
   ],
-  "fetchedAt": 1797982874
+  "fetchedAt": 1798001228
 }
